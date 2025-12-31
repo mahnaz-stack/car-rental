@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اجاره خودرو ثمین</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header class="header">
+        <h1 class="logo">اجاره خودرو <span>ثمین</span></h1>
+
+        <div class="nav">
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">صفحه اصلی</a></li>
+                    <li><a href="#cars">خودروها</a></li>
+                    <li><a href="#about">درباره ما</a></li>
+                    <li><a href="#comments">نظرات مشتریان</a></li>
+                    <li><a href="#contact">تماس با ما</a></li>
+                </ul>
+            </nav>
+ 
+            <div class="nav-buttons">
+                <button class="btn-secondary">ثبت نام</button>
+                <button class="btn-primary">ورود</button>
+            </div>
+        </div>
+
+        <div class="mobile-menu">
+            <i class='bx bx-menu-wide'></i> 
+            <i class='bx bx-x'></i> 
+        </div>
+    </header>
+
+    <section class="hero section" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span>خودروی موردنیازتان را،</span>
+                در زمان نیاز اجاره کنید.
+            </h1>
+            <p class="hero-desc">
+                سرویس اجاره خودروی ما با تنوع بالا و قیمت های مناسب آماده خدمت رسانی به شماست. 
+                خودروهای لوکس، اقتصادی و خانوادگی باشرایط ویژه
+            </p>
+
+            <form action="" class="search-form">
+                <div class="form-group">
+                    <label for="location">محل تحویل</label>
+                    <input type="text" id="location" placeholder="تهران، میدان ونک">
+                </div>
+                <div class="form-group">
+                    <label for="delivery-date">تاریخ تحویل</label>
+                    <input type="text" id="delivery-date" placeholder="تاریخ مورد نظر">
+                </div>
+                <div class="form-group">
+                    <label for="return-date">تاریخ بازگشت</label>
+                    <input type="text" id="return-date" placeholder="تاریخ موردنظر">
+                </div>
+                <button class="btn-primary">
+                    جستجو
+                    <i class='bx bx-search'></i> 
+                </button>
+            </form>
+        </div>
+        <div class="hero-bg"></div>
+        <img src="golden-car.png" alt="خودرو" class="hero-image">
+    </section>
+
+    <section class="cars-section section" id="cars">
+        <h1 class="section-title">
+            آخرین
+            <span>خودروهای ما</span>
+        </h1>
+        <p class="section-desc">
+            مجموعه ای از بهترین خودروهای روز دنیا با شرایط نگهداری عالی 
+            و قیمت های مناسب برای اجاره کوتاه مدت و بلند مدت
+        </p>
+    
+        <!-- منوی کشویی فیلتر -->
+        <div class="filter-dropdown">
+            <select id="car-filter" class="filter-select">
+                <option value="all">مرتب سازی بر اساس</option>
+                <option value="price-low">ارزان ترین اول</option>
+                <option value="price-high">گران ترین اول</option>
+            </select>
+            <i class='bx bx-chevron-down'></i>
+        </div>
+        
+        <div class="cars-grid">
+            <!-- ماشین 1 -->
+            <div class="car-card" data-brand="toyota" data-price="27000000">
+                <img src="Toyota-Hylux.png" alt="تویوتا هیلوکس" class="car-image">
+                <h1>تویوتا هایلوکس</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>اتوماتیک</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-gas-pump'></i>
+                        <span>8.2L/100km</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه مطبوع</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ دوربین 360 درجه</span>
+                    <span class="feature-tag">✅ سانروف پانوراما</span>
+                    <span class="feature-tag">✅ سیستم کمک رانندگی</span>
+                    <span class="feature-tag">✅ صندلی چرم</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                        27.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+            
+            <!-- ماشین 2 -->
+            <div class="car-card" data-brand="toyota" data-price="27000000">
+                <img src="Toyota-Yarris.png" alt="تویوتا یاریس" class="car-image">
+                <h1>تویوتا یاریس</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>اتوماتیک</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-gas-pump'></i>
+                        <span>7.1L/100km</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه مطبوع دو zone</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ کروز کنترل تطبیقی</span>
+                    <span class="feature-tag">✅ صندلی گرمکن</span>
+                    <span class="feature-tag">✅ نمایشگر 8 اینچی</span>
+                    <span class="feature-tag">✅ سیستم صوتی JBL</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                        27.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+            
+            <!-- ماشین 3 -->
+            <div class="car-card" data-brand="Mercedes-Benz-C" data-price="3300000">
+                <img src="Mercedes-Benz-C-class.png" alt="بنز کلاس C"  class="car-image">
+                <h1>بنز کلاس C</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>اتوماتیک</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-gas-pump'></i>
+                        <span>6.9L/100km</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه مطبوع هوشمند</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ کمک رانندگی هوشمند</span>
+                    <span class="feature-tag">✅ شارژ بی‌سیم</span>
+                    <span class="feature-tag">✅ دوربین دید عقب</span>
+                    <span class="feature-tag">✅ سیستم چندرسانه ای</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                       33.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+            
+            <!-- ماشین 4 -->
+            <div class="car-card" data-brand="Mercedes-Benz-S63" data-price="35000000">
+                <img src="Mercedes-Benz-S63.png" alt=">بنز کلاس S63" class="car-image">
+                <h1>بنز کلاس S63</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>اتوماتیک</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-gas-pump'></i>
+                        <span>7.2L/100km</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه مطبوع</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ کنترل کروز</span>
+                    <span class="feature-tag">✅ دوربین دنده عقب</span>
+                    <span class="feature-tag">✅ بلوتوث</span>
+                    <span class="feature-tag">✅ فرمان چرم</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                        35.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+
+            <!-- ماشین 5 -->
+            <div class="car-card" data-brand="Hyundai-Avante" data-price="25000000">
+                <img src="Hyundai-Avante-Automatic.png" alt="هیوندا آوانته اتوماتیک" class="car-image">
+                <h1>هیوندا آوانته اتوماتیک</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>اتوماتیک</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-car-battery'></i>
+                        <span>الکتریکی</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه مطبوع هوشمند</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ اتوپایلوت کامل</span>
+                    <span class="feature-tag">✅ نمایشگر 17 اینچی</span>
+                    <span class="feature-tag">✅ سیستم صوتی 22 اسپیکر</span>
+                    <span class="feature-tag">✅ شارژ سریع</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                        25.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+
+            <!-- ماشین 6 -->
+            <div class="car-card" data-brand="Hyunda-Sonata" data-price="22000000">
+                <img src="Hyunda-Sonata.png" alt="هیوندا سوناتا" class="car-image">
+                <h1>هیوندا سوناتا</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>اتوماتیک 9 سرعته</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-gas-pump'></i>
+                        <span>9.5L/100km</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه 4 zone</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ ماساژ صندلی</span>
+                    <span class="feature-tag">✅ سیستم صوتی Burmester</span>
+                    <span class="feature-tag">✅ نمایشگر دوگانه</span>
+                    <span class="feature-tag">✅ فرمان چوب</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                        22.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+
+            <!-- ماشین 7 -->
+            <div class="car-card" data-brand="Hyundai-Veloster" data-price="29000000">
+                <img src="Hyundai-Veloster.png" alt="هیوندا ولوستر" class="car-image">
+                <h1>هیوندا ولوستر</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>اتوماتیک 8 سرعته</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-gas-pump'></i>
+                        <span>8.8L/100km</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه 4 zone</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ نمایشگر سراسری</span>
+                    <span class="feature-tag">✅ سیستم gesture control</span>
+                    <span class="feature-tag">✅ صندلی مموری</span>
+                    <span class="feature-tag">✅ سیستم صوتی هارمن کاردون</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                        29.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+
+            <!-- ماشین 8 -->
+            <div class="car-card" data-brand="Iran-khodro" data-price="8000000">
+                <img src="Dena-Plus.png" alt="دنا پلاس" class="car-image">
+                <h1>دنا پلاس</h1>
+                <div class="car-specs">
+                    <div class="spec">
+                        <i class='bx bx-user'></i>
+                        <span>5 سرنشین</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-cog'></i>
+                        <span>دنده ای</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-gas-pump'></i>
+                        <span>7.5L/100km</span>
+                    </div>
+                    <div class="spec">
+                        <i class='bx bx-wind'></i>
+                        <span>تهویه مطبوع</span>
+                    </div>
+                </div>
+                <div class="car-features-list">
+                    <span class="feature-tag">✅ سیستم صوتی</span>
+                    <span class="feature-tag">✅ دوربین دنده عقب</span>
+                    <span class="feature-tag">✅ کیسه هوا</span>
+                    <span class="feature-tag">✅  قفل مرکزی</span>
+                </div>
+                <div class="car-price">
+                    <h3 class="price">
+                        8.000.000
+                        <span>تومان/روز</span>
+                    </h3>
+                    <button class="btn-primary">
+                        رزرو 
+                        <i class='bx bx-plus'></i> 
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about-section section" id="about">
+        <img src="Toyota-corola.png" alt="ماشین آبی" class="about-image">
+        <div class="about-bg"></div>
+    
+        <div class="about-content">
+            <h1 class="section-title about-title">
+                 چرا ما را انتخاب کنید؟
+            </h1>
+
+            <p class="section-desc about-desc">با سال ها تجربه در زمینه اجاره خودرو، ما بهترین خدمات را با بالاترین استانداردها به شما ارائه میدهیم.</p>
+        
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class='bx bx-shield-quarter'></i> 
+                    </div>
+                    <div class="feature-content">
+                       <h2>تنوع بالا در خودروهای با کیفیت</h2>
+                       <p>مدل های خودروی مختلف از اقتصادی تا لوکس برای انتخاب شما آماده شده اند.</p>
+                    </div>
+                </div>
+            
+                <div class="feature-item">
+                    <div class="feature-icon">
+                       <i class='bx bx-support'></i> 
+                    </div>
+                   <div class="feature-content">
+                       <h2>پشتیبانی 24 ساعته</h2>
+                       <p>تیم پشتیبانی ما به صورت 24 ساعته آماده پاسخگویی به سوالات شما می باشد.</p>
+                    </div>
+                </div>
+            
+                <div class="feature-item">
+                   <div class="feature-icon">
+                       <i class='bx bx-dollar-circle'></i> 
+                    </div>
+                    <div class="feature-content">
+                       <h2>قیمت های مناسب</h2>
+                       <p>با توجه به تنوع خودروها، قیمت های مناسب و رقابتی برای همه سلیقه ها داریم.</p>
+                    </div>
+                </div>
+           </div>
+        </div>
+    </section>
+
+    <section class="comments-section section" id="comments">
+        <h1 class="section-title">
+            تجربه مشتریان
+            <span>از خدمات ما</span>
+        </h1>
+        <p class="section-desc">
+           صدها مشتری راضی به ما اعتماد کرده‌اند. اینجا برخی از تجربیات آنها را می‌خوانید
+        </p>
+
+        <div class="comments-grid">
+            <div class="comment-card">
+                <div class="comment-header">
+                    <div class="comment-avatar">
+                        <img src="photo-1472099645785-5658abf4ff4e.png" alt="علی محمدی">
+                    </div>
+                    <div class="comment-user">
+                        <h3 class="comment-name">علی محمدی</h3>
+                        <div class="comment-rating">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="comment-content">
+                    <p>"برای سفر خانوادگی به شمال از این سرویس استفاده کردم. خودروی تویوتا راو4 کاملاً تمیز و سالم بود. پشتیبانی 24 ساعته واقعاً عالی کار میکرد."</p>
+                </div>
+                <div class="comment-meta">
+                    <span class="comment-date">۲ هفته پیش</span>
+                    <span class="comment-car">هیوندا</span>
+                </div>
+            </div>
+
+            <div class="comment-card">
+                <div class="comment-header">
+                    <div class="comment-avatar">
+                        <img src="photo-1487412720507-e7ab37603c6f.png" alt="سارا احمدی">
+                    </div>
+                    <div class="comment-user">
+                        <h3 class="comment-name">سارا احمدی</h3>
+                        <div class="comment-rating">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star-half'></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="comment-content">
+                    <p>"تسلا مدل S رو برای مراسم خاصی اجاره کردم. کیفیت خودرو فوق العاده بود و خدمات تحویل درب منزل واقعاً راحت بود. حتماً再次 استفاده خواهم کرد."</p>
+                </div>
+                <div class="comment-meta">
+                    <span class="comment-date">۱ ماه پیش</span>
+                    <span class="comment-car">تویوتا</span>
+                </div>
+            </div>
+
+            <div class="comment-card">
+                <div class="comment-header">
+                    <div class="comment-avatar">
+                        <img src="photo-1507003211169-0a1dd7228f2d.png" alt="محمدرضا حسینی">
+                    </div>
+                    <div class="comment-user">
+                        <h3 class="comment-name">محمدرضا حسینی</h3>
+                        <div class="comment-rating">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="comment-content">
+                    <p>"به عنوان کسی که مرتب از سرویس‌های اجاره خودرو استفاده می‌کنم، باید بگم این مجموعه از نظر تنوع خودرو و قیمت‌گذاری منصفانه واقعاً عالی عمل کرده."</p>
+                </div>
+                <div class="comment-meta">
+                    <span class="comment-date">۳ روز پیش</span>
+                    <span class="comment-car">مرسدس بنز</span>
+                </div>
+            </div>
+
+            <div class="comment-card">
+                <div class="comment-header">
+                    <div class="comment-avatar">
+                        <img src="photo-1535713875002-d1d0cf377fde.png" alt="رضا کریمی">
+                    </div>
+                    <div class="comment-user">
+                        <h3 class="comment-name">رضا کریمی</h3>
+                        <div class="comment-rating">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bx-star'></i>
+                            <span>4.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="comment-content">
+                    <p>"پورشه 911 رو برای عکس‌برداری تجاری اجاره کردم. خودرو شرایط ایده‌آلی داشت و تیم پشتیبانی در تمام مراحل همراه بود. فقط قیمت کمی بالاست."</p>
+                </div>
+                <div class="comment-meta">
+                    <span class="comment-date">۲ ماه پیش</span>
+                    <span class="comment-car"> هیوندا</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="comments-cta">
+            <p>شما هم تجربه خود را با ما به اشتراک بگذارید</p>
+            <button class="btn-primary" id="open-comment-modal">
+                ثبت نظر
+                <i class='bx bx-edit'></i>
+            </button>
+        </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+        <h1 class="section-title contact-title">
+           تماس با ما
+        </h1>
+        <p class="section-desc contact-desc">
+            هر گونه سوال، پیشنهاد یا انتقاد می توانید از طریق فرم زیر با ما در ارتباط باشید.
+        </p>
+        <div class="contact-content">
+            <form action="" class="contact-form">
+                <div class="form-group">
+                    <label for="full-name">نام کامل</label>
+                    <input type="text" id="full-name" placeholder="نام و نام خانوادگی">
+                </div>
+                <div class="form-group">
+                    <label for="email">ایمیل</label>
+                    <input type="email" id="email" placeholder="ایمیل">
+                </div>
+                <div class="form-group">
+                    <label for="message">پیام</label>
+                    <textarea id="message" placeholder="متن پیام" rows="4"></textarea>
+                </div>
+                <button class="btn-primary" type="submit">ارسال</button>
+            </form>
+
+            <div class="contact-info">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class='bx bx-current-location'></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>آدرس</h3>
+                        <p>تهران، خیابان ولیعصر، نرسیده به میدان ولیعصر، پلاک 1200</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class='bx bxs-envelope'></i> 
+                    </div>
+                    <div class="feature-content">
+                        <h3>ایمیل</h3>
+                        <p>info@car-rent.ir</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class='bx bxs-phone'></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>تلفن</h3>
+                        <p>021-88563214</p>
+                        <p>0912-345-6789</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content section">
+            <div>
+                <h1>اجاره خودرو ثمین</h1>
+                <p>با بیش از 15 سال سابقه درخشان و هزاران مشتری راضی</p>
+                <div class="rental-conditions">
+                    <h3>شرایط اجاره:</h3>
+                    <ul>
+                        <li>✅ حداقل سن: ۲۱ سال</li>
+                        <li>✅ گواهینامه: معتبر بین‌المللی</li>
+                        <li>✅ کارت اعتباری: برای ضمانت</li>
+                        <li>✅ بیمه: شامل تصادف و سرقت</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-menu">
+                <span class="footer-title">منو</span>
+                <ul>
+                    <li><a href="#home">صفحه اصلی</a></li>
+                    <li><a href="#cars">خودروها</a></li>
+                    <li><a href="#about">درباره ما</a></li>
+                    <li><a href="#comments">نظرات مشتریان</a></li>
+                    <li><a href="#contact">تماس با ما</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-menu">
+                <span class="footer-title">ما را دنبال کنید</span>
+                <div class="social-icons">
+                    <a href="#" class="social-link instagram">
+                        <i class='bx bxl-instagram'></i>
+                        اینستاگرام
+                    </a>
+                    <a href="#" class="social-link telegram">
+                        <i class='bx bxl-telegram'></i>
+                        تلگرام
+                    </a>
+                    <a href="#" class="social-link whatsapp">
+                        <i class='bx bxl-whatsapp'></i>
+                        واتس‌اپ
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+        <p class="footer-copyright">
+            تمامی حقوق مادی و معنوی این سایت متعلق به شرکت ثمین می باشد.
+        </p>
+    </footer>
+
+    <!-- توپ های شناور -->
+    <div class="floating-ball blue-ball"></div>
+    <div class="floating-ball orange-ball"></div>
+    <div class="floating-ball green-ball"></div>
+    <div class="floating-ball purple-ball"></div>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        ScrollReveal({ 
+            delay: 400, distance: "60px", duration: 2000,
+        }); 
+        
+        ScrollReveal().reveal(".hero-title");
+        ScrollReveal().reveal(".hero-desc", { delay: 600 });
+        ScrollReveal().reveal(".section-title");
+        ScrollReveal().reveal(".section-desc", { delay: 600 });
+        ScrollReveal().reveal(".hero-content", { delay: 800 });
+        ScrollReveal().reveal(".search-form", { delay: 1000, origin:"right" });
+        ScrollReveal().reveal(".hero-image", { delay: 600, origin:"left", duration: 2500 });
+        ScrollReveal().reveal(".filter-dropdown", { delay: 600 });
+        ScrollReveal().reveal(".cars-grid .car-card", { 
+            delay: 400, 
+            interval: 200, 
+            duration: 1200, 
+            distance: "40px", 
+            origin: "bottom", 
+            easing: "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+            opacity: 0.3,
+            scale: 0.9
+        });
+        ScrollReveal().reveal(".about-image", { delay: 600, origin:"right", duration: 2500});
+        ScrollReveal().reveal(".features-list .feature-item", { delay: 600, interval: 300});
+        ScrollReveal().reveal(".comments-grid .comment-card", { delay: 1000, interval: 300});
+        ScrollReveal().reveal(".contact-form .form-group", { delay: 1200, interval: 300});
+    </script>
+</body>
+</html>
